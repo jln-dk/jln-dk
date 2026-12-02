@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jespercodes.com">Portfolio</a> ·
+  <a href="https://jesperlund.me">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/jesper-lund-dk/">LinkedIn</a>
 </p>
 
@@ -15,4 +15,4 @@ I focus on product development, translating customer and business needs into dig
 
 ### Get in touch
 
-[Send me a message](https://jespercodes.com/#contact) · [Connect on LinkedIn](https://www.linkedin.com/in/jesper-lund-dk/)
+[Send me a message](https://jesperlund.me/#contact) · [Connect on LinkedIn](https://www.linkedin.com/in/jesper-lund-dk/)
